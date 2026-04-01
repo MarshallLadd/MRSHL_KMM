@@ -16,3 +16,14 @@ local.properties
 git.ssh
 
 git.ssh.pub
+
+# iOS / CocoaPods
+iosApp/Pods/
+
+# Xcode user data
+**/xcuserdata/
+*.xcuserstate
+
+# KMM build artifacts
+*.klib
+xcframeworks/

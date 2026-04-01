@@ -26,5 +26,4 @@ iosApp/Pods/
 
 # KMM build artifacts
 *.klib
-*.framework
 xcframeworks/
